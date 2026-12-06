@@ -1,16 +1,29 @@
-## Hi there 👋
+# Bonjour, je suis Kantaoui
 
-<!--
-**Kantaoui10/Kantaoui10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingénieur d'État en génie informatique, basé au Maroc. Je développe des applications web de gestion avec **Angular**, **Spring Boot** et **MySQL**.
 
-Here are some ideas to get you started:
+## Ce que je fais
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Applications full-stack : API REST sécurisée (JWT), interfaces Angular, bases de données relationnelles
+- Conteneurisation avec Docker et Docker Compose
+- En formation en cybersécurité et intelligence artificielle
+
+## Projets
+
+| Projet | Description |
+| --- | --- |
+| [projects](https://github.com/Kantaoui10/projects) | Sélection de projets : gestion des étudiants, plateforme d'administration (PFE), Docker + Nginx + Flask |
+| [Portfolio](https://kantaoui10.github.io/portfolio/) | Mon portfolio en ligne |
+
+## Technologies
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kentaoui-kantaoui-57543b38b/)
